@@ -1,0 +1,13 @@
+export const MAX_PDF_BYTES = 25 * 1024 * 1024;
+export const MAX_STUDY_FILE_BYTES = MAX_PDF_BYTES;
+export const STUDY_DOCS_BUCKET = "study-docs";
+export const LOCAL_DATA_DIR = ".data";
+export const LOCAL_DOCS_FILE = "documents.json";
+export const LOCAL_KITS_FILE = "exam_kits.json";
+export const LOCAL_FOLDERS_FILE = "folders.json";
+export const LOCAL_USAGE_FILE = "usage.json";
+export const MIN_PDF_TEXT_CHARS = 200;
+export const MIN_SOURCE_TEXT_CHARS = MIN_PDF_TEXT_CHARS;
+export const MAX_PDF_TEXT_CHARS = 80_000;
+export const MAX_SOURCE_TEXT_CHARS = MAX_PDF_TEXT_CHARS;
+export const GENERATE_SOURCE_CHARS = 7_500;
